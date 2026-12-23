@@ -1,10 +1,6 @@
 # Hi, I'm Leon 👋
 
 **Computer Science & Software Engineering graduate** from Maynooth University, Ireland 🇮🇪, now based in Alicante, Spain 🇪🇸.
-I'm looking for a graduate or junior role in **software engineering**, **data** or **Power Platform**.
-
-- 🏢 Work placement at **Trane Technologies**: designed a self-service procurement card portal (Power Apps, Power Automate, SharePoint) that was approved for rollout.
-- 🎹 Outside code: piano and music production.
 
 <a href="https://www.linkedin.com/in/leon-kozak"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 📫 **leonkozak0@gmail.com**
